@@ -1,0 +1,7 @@
+a=input("Enter a paragraph")
+print("Total number of charaters are",len(a))
+print("Total number of a are",a.count('a'))
+print("Total number of e are",a.count('e'))
+print("Total number of i are",a.count('i'))
+print("Total number of o are",a.count('o'))
+print("Total number of u are",a.count('u'))
